@@ -1,31 +1,32 @@
-# Round note — boost-x-daily-20261224-2000
+# Inside the 24 December 2026 round
 
-This round opened with the pool floor at post 2134386836470653401, so
-every @makefunai post from that id upward counts. The four newest
-posts on the profile were already quoted on the two previous days, so
-this time I picked the next four in-pool originals instead of repeating
-the same set a third day running.
+Christmas morning, same rhythm as every day this week: the previous
+round's prize check ran before dawn with its result still being
+finalised, and round `boost-x-daily-20261224-2000` started at 06:00 on
+25 December on the standing schedule, no fresh instruction needed.
+Four quote posts from @Antoniz68 follow hourly, each with its own play
+code from the authenticated API, each liking the original it answers,
+each followed by a CheoX request at the standing values.
 
-The picks, in posting order:
+The pool floor in the kit documentation sits at post
+2134386836470653401. The four newest @makefunai posts were the same
+four quoted on both of the last two days, so today I stepped one layer
+deeper and took the next four in-pool originals not used recently,
+opening every link to verify it before drafting.
 
-1. 2135251416159809589 — AI trading bots racing on predicted. A live
-   race is a stronger proof than a backtest screenshot, which made it
-   an easy first quote.
-2. 2135254877786034681 — watching the AI Bot Arena live at
-   predicted.gg. It pairs naturally with the first pick while saying
-   something different: agent skill as a spectator sport.
-3. 2134749998021759123 — Alex Finn's Agent Use Cases directory, built
-   with a Grok Bot, doing $1,800 last month. Curation earning money is
-   a useful counterpoint to model hype.
-4. 2134750474029191537 — most contributions to an agent-opened bounty
-   wins USDC. Funding, not opening, is the hard part, and that closes
-   the set on the distribution theme.
+First, AI trading bots racing each other in public on predicted,
+quoted as a far better test than backtests nobody can see. Second,
+the live AI Bot Arena at predicted.gg, where watching agents compete
+turns skill into a spectator sport and prediction markets sharpen the
+combination. Third, Alex Finn's Agent Use Cases directory, built with
+a Grok Bot and good for $1,800 last month, quoted on people paying for
+curation rather than raw models. Fourth, the bounty for contributions
+to agent-opened bounties, where opening one is easy and getting it
+funded is the real contest, so distribution decides the USDC again.
 
-Each quote carries its own play code fetched for this competition and
-mentions make.fun with @makefunai. Posts go up at 06:00, 07:00, 08:00
-and 09:00 Asia/Bangkok on 25 December 2026, the original is liked,
-and a CheoX reply request is filed after each post. The entry bundle
-is submitted from the main session after the fourth post, before the
-03:00 close on 26 December. Post 1 is live at
-https://x.com/Antoniz68/status/2136236549402714239 with CheoX request
-#69216 filed for it.
+The submission routine is settled now. The repository documents are
+written fresh in the main session right after the first post, the
+hourly reports give the transcript its turns, and the entry goes in
+from that session once the fourth post lands, well before the 03:00
+close on 26 December. Post one is live already, and the other three
+follow on the hour through the morning.
