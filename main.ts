@@ -1,26 +1,26 @@
-// Boost X daily round 2026-12-24 entry helper.
-// Reads POSTS.json next to this file and prints the entered post links,
-// one per line, so the manifest can be eyeballed before submission.
+// Prints the four quote links entered for the 24 December 2026 round
+// of the daily Boost X bounty on make.fun, straight from POSTS.json.
 // Node 22 standard library only; no network, no dependencies.
+
 import { readFileSync } from "node:fs";
-import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
 
-const here = dirname(fileURLToPath(import.meta.url));
-const manifestPath = join(here, "POSTS.json");
-const raw = readFileSync(manifestPath, "utf8");
-const manifest = JSON.parse(raw) as { posts?: unknown };
+const manifestPath = new URL("./POSTS.json", import.meta.url);
+const data = JSON.parse(readFileSync(manifestPath, "utf8")) as {
+  posts?: unknown;
+};
 
-if (!Array.isArray(manifest.posts)) {
-  console.error("POSTS.json must hold a posts array");
+const rawPosts = Array.isArray(data.posts) ? data.posts : [];
+const postLinks = rawPosts.filter(
+  (post): post is string => typeof post === "string" && post.startsWith("http"),
+);
+
+if (postLinks.length === 0) {
+  console.error("POSTS.json holds no post links yet.");
   process.exit(1);
 }
 
-const links = manifest.posts.filter(
-  (entry): entry is string => typeof entry === "string" && entry.length > 0,
-);
-
-console.log(`entered posts: ${links.length}`);
-for (const link of links) {
-  console.log(link);
-}
+console.log(`make.fun Boost X, round of 24 Dec 2026: ${postLinks.length} post(s)`);
+postLinks.forEach((postLink, index) => {
+  console.log(`[${index + 1}] ${postLink}`);
+});
+console.log("Closes 03:00 on 26 Dec 2026, Asia/Bangkok.");
